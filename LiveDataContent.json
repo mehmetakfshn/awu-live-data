@@ -1,0 +1,88 @@
+{
+	"version": "1.0.0",
+	"last_updated": "2026-04-05",
+
+	"balance": {
+		"version": "0.1.0",
+		"entries": [
+			{
+				"category": "Unit",
+				"item": "Warrior",
+				"property": "Combat",
+				"value": 8,
+				"description": "Warrior base combat slightly reduced for early game balance"
+			},
+			{
+				"category": "Unit",
+				"item": "Archer",
+				"property": "RangedCombat",
+				"value": 7,
+				"description": "Archer ranged power adjusted"
+			},
+			{
+				"category": "Building",
+				"item": "Library",
+				"property": "ScienceBonus",
+				"value": 3,
+				"description": "Library science output increased"
+			},
+			{
+				"category": "Building",
+				"item": "Market",
+				"property": "GoldBonus",
+				"value": 4,
+				"description": "Market gold generation buffed"
+			},
+			{
+				"category": "Technology",
+				"item": "Writing",
+				"property": "Cost",
+				"value": 55,
+				"description": "Writing tech cost slightly reduced"
+			}
+		]
+	},
+
+	"loading_screen": {
+		"quotes": [
+			"Bir imparatorluk kurmak yıllar alır, yıkmak bir gün. - Anonim",
+			"Strateji, kaynakları en etkili şekilde kullanma sanatıdır.",
+			"Barış, savaşa hazırlanarak korunur. - Vegetius",
+			"Bilgi güçtür, ama ancak uygulandığında. - Francis Bacon",
+			"Her büyük medeniyet, küçük bir köyden başladı.",
+			"Diplomasi, kılıcını kınında tutarak kazanma sanatıdır.",
+			"Teknoloji, medeniyetin motorudur.",
+			"Bir lider hem savaşçı hem de düşünür olmalıdır.",
+			"Ticaret, milletleri birbirine bağlayan görünmez köprüdür.",
+			"Tarih, zafer kazananlar tarafından yazılır."
+		],
+		"tips": [
+			"İlk birkaç tur keşif birimi üretmek, harita kontrolü için kritiktir.",
+			"Ticaret yolları kurarak pasif gelir elde edebilirsiniz.",
+			"Kaynak çeşitliliği, güçlü bir ekonominin temelidir.",
+			"Diplomatik ilişkilerinizi takip edin — müttefikler savaşta hayat kurtarır.",
+			"Sis içindeki düşman birlikleri sizi göremez — bunu avantajınıza kullanın.",
+			"Tepelerdeki birimler savunmada bonus alır.",
+			"Şehir üretim kuyruğunu stratejik planlayın — acil ihtiyaçları önceliklendirin.",
+			"Bilim ağacında ilerlerken askeri ve ekonomik teknolojileri dengeleyin.",
+			"Barbar kamplarını temizlemek hem deneyim hem altın kazandırır.",
+			"Yönetim kartlarınızı duruma göre değiştirmeyi unutmayın."
+		]
+	},
+
+	"world_event_weights": {
+		"Plague": 1.0,
+		"Famine": 1.0,
+		"GoldenAge": 1.0,
+		"Revolution": 1.0,
+		"NaturalDisaster": 1.0,
+		"EconomicCrisis": 1.0,
+		"ScientificRenaissance": 1.0,
+		"BarbarianInvasion": 1.0,
+		"TradeDisruption": 1.0,
+		"ReligiousReformation": 1.0,
+		"CulturalRenaissance": 1.0,
+		"DiplomaticIncident": 1.0,
+		"MilitaryCoup": 1.0
+	}
+}
